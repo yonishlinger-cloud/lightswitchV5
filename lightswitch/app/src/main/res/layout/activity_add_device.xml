@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/brand_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/tvAddDeviceTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="הוספת מכשיר חדש"
+            android:textColor="@color/brand_primary"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="32dp"
+            android:layout_marginTop="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="שם המכשיר (למשל: מזגן)"
+            android:textColor="#DDDDDD"
+            android:layout_marginBottom="8dp"/>
+        <EditText
+            android:id="@+id/etDeviceName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_field"
+            android:textColor="#FFFFFF"
+            android:paddingStart="16dp"
+            android:hint="הקלד שם..."
+            android:textColorHint="#BBBBBB"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="מיקום (למשל: כיתה י'1)"
+            android:textColor="#DDDDDD"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+        <EditText
+            android:id="@+id/etDeviceLocation"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_field"
+            android:textColor="#FFFFFF"
+            android:paddingStart="16dp"
+            android:hint="הקלד מיקום..."
+            android:textColorHint="#BBBBBB"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="מזהה מכשיר (ID)"
+            android:textColor="#DDDDDD"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+        <EditText
+            android:id="@+id/etDeviceId"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_field"
+            android:textColor="#FFFFFF"
+            android:paddingStart="16dp"
+            android:hint="XXX-XXX"
+            android:textColorHint="#BBBBBB"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="תזמון הפעלה (שעה:דקה - למשל 17:00)"
+            android:textColor="#DDDDDD"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="8dp"/>
+        <EditText
+            android:id="@+id/etScheduleTime"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_input_field"
+            android:textColor="#FFFFFF"
+            android:paddingStart="16dp"
+            android:hint="HH:mm"
+            android:textColorHint="#BBBBBB"
+            android:inputType="time"/>
+
+        <View android:layout_width="match_parent" android:layout_height="32dp"/>
+
+        <Button
+            android:id="@+id/btnSaveDevice"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="@color/brand_primary"
+            android:text="שמור מכשיר"
+            android:textColor="@color/brand_background"
+            android:textStyle="bold"
+            android:textSize="18sp"/>
+
+        <Button
+            android:id="@+id/btnCancel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#00000000"
+            android:text="ביטול"
+            android:textColor="#FF6B6B"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

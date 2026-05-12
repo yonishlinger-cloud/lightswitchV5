@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "367981317160",
+    "project_id": "lightswitch-15228",
+    "storage_bucket": "lightswitch-15228.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:367981317160:android:483dfa852f87dba760791d",
+        "android_client_info": {
+          "package_name": "com.example.lightswitch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDrwpeSRjlz1hWcNt3LIiyDuwWFQS1lsdI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

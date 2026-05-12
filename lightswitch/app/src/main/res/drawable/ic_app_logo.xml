@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="200"
+    android:viewportHeight="200">
+    <!-- Outer Circle -->
+    <path
+        android:pathData="M100,20 A80,80 0 1 1 99.9,20"
+        android:strokeColor="@color/brand_primary"
+        android:strokeWidth="5"
+        android:fillColor="#00000000"/>
+    
+    <!-- Bulb Shape -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="@color/brand_primary"
+        android:strokeWidth="4"
+        android:pathData="M100,60 A25,25 0 1 0 100,110 L100,110 A25,25 0 0 0 100,60 M100,110 L100,130 M85,130 L115,130 M90,135 L110,135 M95,140 L105,140"/>
+
+    <!-- Signal waves -->
+    <path
+        android:strokeColor="@color/brand_primary"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M80,45 Q100,30 120,45"/>
+    <path
+        android:strokeColor="@color/brand_primary"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M85,52 Q100,42 115,52"/>
+</vector>
